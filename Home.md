@@ -2,6 +2,8 @@
  Script to download Block Group Level Census Data [returns data frame]
  requires Census API key
  Example call:
+
+
  hhsize_BG <- getCensusData(name = "sf1", 	
                             vintage = 2010, 	
                             key = api_key, 	
